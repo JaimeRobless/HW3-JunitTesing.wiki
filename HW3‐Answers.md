@@ -22,3 +22,10 @@ This java code is a method that takes an integer k and integer array called “l
 
 ## F.Compile and Run Test Cases
 Since there were no errors I added one myself which was changing " i < n" to "i <= n" and then ran the test
+
+![Captura desde 2025-05-04 17-51-35](https://github.com/user-attachments/assets/c2e71020-e319-403b-a058-820114c4d7db)
+
+As we can see there are error thrown because the fault causes the loop to run one extra iteration 
+
+## G.Measure Code Coverage
+As seen in part E we get 100% code coverage when using the original code
